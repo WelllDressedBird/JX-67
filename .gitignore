@@ -74,12 +74,7 @@ JuceLibraryCode/juce_*_wrapper.hpp
 *.log
 *.out
 
-# Installers
-installers/
-*.exe
-*.msi
-*.dmg
-*.pkg
+
 
 # CMake temporary files
 CMakeCache.txt

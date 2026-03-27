@@ -6,7 +6,7 @@
 set -e
 
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
-PROJECT_NAME="JX11"
+PROJECT_NAME="JX67"
 VERSION="1.0.0"
 XCODEPROJ="$SCRIPT_DIR/Builds/MacOSX/${PROJECT_NAME}.xcodeproj"
 BUILD_DIR="$SCRIPT_DIR/build"
