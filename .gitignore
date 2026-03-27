@@ -1,0 +1,113 @@
+# Build directories
+build/
+Builds/**/build/
+Builds/**/Intermediate/
+Builds/*/Debug/
+Builds/*/Release/
+Builds/*/MinSizeRel/
+Builds/*/RelWithDebInfo/
+CMakeFiles/
+CMakeUserPresets.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-*
+
+# Xcode
+Builds/MacOSX/JX11.xcodeproj/xcuserdata/
+Builds/MacOSX/JX11.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace/xcshareddata/
+xcshareddata/
+
+# Visual Studio
+Builds/VisualStudio*/Debug/
+Builds/VisualStudio*/Release/
+Builds/VisualStudio*/.vs/
+*.vcxproj.user
+*.sln.DotSettings.user
+ipch/
+
+# Linux
+Builds/LinuxMakefile/build/
+*.o
+*.so
+*.a
+*.d
+
+# macOS
+*.app/
+*.bundle/
+*.component/
+*.vst3/
+
+# Plugin builds and artifacts
+*.vst
+*.au
+*.aax
+*.app
+*.component
+*.vst3
+*.so
+*.dll
+*.dylib
+
+# Generated files
+JuceLibraryCode/juce_*_wrapper.cpp
+JuceLibraryCode/juce_*_wrapper.hpp
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.temp
+*.log
+*.out
+
+# Installers
+installers/
+*.exe
+*.msi
+*.dmg
+*.pkg
+
+# CMake temporary files
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Dependencies (if applicable)
+/JUCE/
+/juce/
+
+# Node modules (if using npm/yarn)
+node_modules/
+.npmrc
+
+# OS-specific
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Local configuration
+.env
+.env.local
+secrets.json
+
+# Clion
+.clion-config.edn
